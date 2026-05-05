@@ -1,0 +1,14 @@
+{
+ 
+  "endpoint": "https://prfbzjbysvojlwpgseuz.supabase.co/rest/v1/vr_tracking_sessions",
+  "apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InByZmJ6amJ5c3Zvamx3cGdzZXV6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI3ODUzOTUsImV4cCI6MjA4ODM2MTM5NX0.XEjo1bewMx3WRSYj5cF_qk1SEziEPTUrXtvWjLMs3Vo",
+  "framesPerFile": 150,
+  "frameRate": 72,
+  "handTracking": true,
+  "primaryButton": true,
+  "secondaryButton":true,
+  "grip":true,
+  "trigger":true,
+  "joystick":true
+
+} 
